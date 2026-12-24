@@ -4,7 +4,7 @@ Week-1 Security lab setup
 
 # 🔐 Cybersecurity Lab Environment Setup
  
-Week 1 project, Networkwalks Cybersecurity Internship (Batch [YOUR BATCH])
+Week 1 project, Networkwalks Cybersecurity Internship (Batch B084D)
  
 ## 📌 Project Overview
  
